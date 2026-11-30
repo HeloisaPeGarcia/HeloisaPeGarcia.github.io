@@ -1,570 +1,312 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <!-- Primary SEO Meta Tags -->
-  <title>Heloisa Garcia | Portfolio - DevOps & Cloud Developer</title>
-  <meta name="description" content="Portfolio profissional de Heloisa Garcia, Desenvolvedora de Software graduada em ADS e pós-graduanda em DevOps e Arquitetura Cloud pela FIAP.">
-  <meta name="keywords" content="DevOps, Cloud Computing, FIAP, Senac, AWS, Azure, Java, GitHub, Heloisa Garcia, Desenvolvedora de Software">
-  <meta name="author" content="Heloisa Garcia">
-  
-  <!-- Open Graph / Social Media Meta Tags -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://heloisapegarcia.github.io/">
-  <meta property="og:title" content="Heloisa Garcia | Portfolio - DevOps & Cloud Developer">
-  <meta property="og:description" content="Engenharia de Software, Automação de Infraestrutura e Arquitetura Cloud. Pós-graduanda FIAP.">
-  <meta property="og:image" content="https://heloisapegarcia.github.io/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 
-  <!-- Twitter Meta Tags -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Heloisa Garcia | Portfolio - DevOps & Cloud Developer">
-  <meta name="twitter:description" content="Engenharia de Software, Automação de Infraestrutura e Arquitetura Cloud.">
-  <meta name="twitter:image" content="https://heloisapegarcia.github.io/og-image.png">
+<!-- Primary SEO Meta Tags -->
+<title>Heloisa Garcia | Portfolio Interativo — DevOps & Cloud Developer</title>
+<meta name="description" content="Portfolio interativo de Heloisa Garcia simulando um desktop macOS: explore projetos, stack e experiência navegando por Finder, Terminal, Notas e Mail.">
+<meta name="keywords" content="DevOps, Cloud Computing, FIAP, Senac, AWS, Azure, Java, GitHub, Heloisa Garcia, Desenvolvedora de Software">
+<meta name="author" content="Heloisa Garcia">
 
-  <!-- Favicon & Theme Color -->
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-  <link rel="alternate icon" href="favicon.ico">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <meta name="theme-color" content="#124a5c">
+<!-- Open Graph / Social Media Meta Tags -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://heloisapegarcia.github.io/">
+<meta property="og:title" content="Heloisa Garcia | Portfolio Interativo — DevOps & Cloud Developer">
+<meta property="og:description" content="Portfolio interativo simulando um desktop macOS. Explore projetos, stack e experiência de forma totalmente navegável.">
+<meta property="og:image" content="https://heloisapegarcia.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 
-  <!-- FontAwesome for Premium Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<!-- Twitter Meta Tags -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Heloisa Garcia | Portfolio Interativo — DevOps & Cloud Developer">
+<meta name="twitter:description" content="Portfolio interativo simulando um desktop macOS, totalmente navegável.">
+<meta name="twitter:image" content="https://heloisapegarcia.github.io/og-image.png">
 
-  <!-- Link custom style.css -->
-  <link rel="stylesheet" href="style.css">
+<!-- Favicon & Theme Color -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="alternate icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#124a5c">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- PRINT ONLY HEADER (Visible only in print preview/Ctrl+P) -->
-  <div class="print-only-header" style="display: none;">
-    <h1>Heloisa Garcia</h1>
-    <div class="subtitle">Desenvolvedora de Software | Foco em DevOps e Cloud</div>
-    <div class="meta-info">
-      <div><i class="fa fa-envelope"></i> heloisa.design.99freelas@gmail.com</div>
-      <div><i class="fa fa-map-marker-alt"></i> São Paulo, SP, Brasil</div>
-      <div><i class="fab fa-linkedin"></i> linkedin.com/in/heloisa-pgarcia</div>
-      <div><i class="fab fa-github"></i> github.com/HeloisaPeGarcia</div>
+<!-- ============ DESKTOP (desktop/tablet only) ============ -->
+<div class="desktop" id="desktop">
+
+  <div class="wallpaper"></div>
+
+  <!-- Menu Bar -->
+  <div class="menubar">
+    <div class="menubar-left">
+      <button class="apple-btn" id="apple-menu-btn" aria-label="Menu Apple">
+        <svg viewBox="0 0 64 64" width="15" height="15">
+          <rect x="16" y="14" width="7" height="36" rx="3.5" fill="currentColor"/>
+          <rect x="41" y="14" width="7" height="36" rx="3.5" fill="currentColor"/>
+          <polygon points="23,28 41,22 41,36 23,42" fill="currentColor"/>
+        </svg>
+      </button>
+      <span class="active-app-name" id="active-app-name">Finder</span>
+      <span class="menu-item">Arquivo</span>
+      <span class="menu-item">Editar</span>
+      <span class="menu-item">Visualizar</span>
+      <span class="menu-item">Janela</span>
+      <span class="menu-item">Ajuda</span>
+    </div>
+    <div class="menubar-right">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-solid fa-wifi"></i>
+      <i class="fa-solid fa-battery-three-quarters"></i>
+      <span id="clock">--:--</span>
+    </div>
+
+    <!-- Apple dropdown -->
+    <div class="apple-dropdown" id="apple-dropdown">
+      <div class="dropdown-item" data-open="about-mac"><i class="fa-solid fa-circle-info"></i> Sobre Este Mac</div>
+      <div class="dropdown-sep"></div>
+      <div class="dropdown-item" data-action="open-real-site"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver versão clássica do site</div>
+      <div class="dropdown-item" data-action="toggle-theme"><i class="fa-solid fa-circle-half-stroke"></i> Alternar Aparência</div>
     </div>
   </div>
 
-  <!-- NAVIGATION HEADER -->
-  <header id="header">
-    <div class="container nav-container">
-      <div class="logo">
-        <a href="#hero">HELOISA<span>.GARCIA</span></a>
-      </div>
-      
-      <div class="header-right">
-        <!-- Theme Toggle Button -->
-        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar modo escuro ou claro" title="Alternar tema">
-          <i class="fa-solid fa-moon"></i>
-        </button>
-        
-        <!-- Hamburger Menu for Mobile -->
-        <div class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-      </div>
-      
-      <nav>
-        <ul id="nav-menu">
-          <li><a href="#hero" class="active">Início</a></li>
-          <li><a href="#about">Sobre</a></li>
-          <li><a href="#skills">Competências</a></li>
-          <li><a href="#experience">Experiência</a></li>
-          <li><a href="#projects">Projetos</a></li>
-          <li><a href="#contact" class="btn-nav">Contato</a></li>
-        </ul>
-      </nav>
+  <!-- Desktop icons -->
+  <div class="desktop-icons">
+    <div class="desktop-icon" data-open="finder">
+      <div class="dicon-glyph"><i class="fa-solid fa-folder"></i></div>
+      <span>Projetos</span>
     </div>
+    <div class="desktop-icon" data-href="Profile.pdf">
+      <div class="dicon-glyph"><i class="fa-solid fa-file-pdf"></i></div>
+      <span>Currículo.pdf</span>
+    </div>
+    <div class="desktop-icon" data-open="trash">
+      <div class="dicon-glyph"><i class="fa-solid fa-trash-can"></i></div>
+      <span>Lixeira</span>
+    </div>
+  </div>
+
+  <!-- Windows mount here -->
+  <div id="windows-container"></div>
+
+  <!-- Dock -->
+  <div class="dock-wrap">
+    <div class="dock">
+      <div class="dock-item" data-open="finder" data-label="Finder">
+        <div class="dock-icon dock-finder"><i class="fa-solid fa-folder-open"></i></div>
+        <span class="dock-dot"></span>
+      </div>
+      <div class="dock-item" data-open="terminal" data-label="Terminal">
+        <div class="dock-icon dock-terminal"><i class="fa-solid fa-terminal"></i></div>
+        <span class="dock-dot"></span>
+      </div>
+      <div class="dock-item" data-open="notes" data-label="Notas">
+        <div class="dock-icon dock-notes"><i class="fa-solid fa-note-sticky"></i></div>
+        <span class="dock-dot"></span>
+      </div>
+      <div class="dock-item" data-open="mail" data-label="Mail">
+        <div class="dock-icon dock-mail"><i class="fa-solid fa-envelope"></i></div>
+        <span class="dock-dot"></span>
+      </div>
+      <div class="dock-item" data-open="safari" data-label="Safari">
+        <div class="dock-icon dock-safari"><i class="fa-solid fa-compass"></i></div>
+        <span class="dock-dot"></span>
+      </div>
+      <div class="dock-sep"></div>
+      <div class="dock-item" data-open="trash" data-label="Lixeira">
+        <div class="dock-icon dock-trash"><i class="fa-solid fa-trash-can"></i></div>
+        <span class="dock-dot"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Boot hint -->
+  <div class="boot-hint" id="boot-hint">
+    <i class="fa-solid fa-arrow-down"></i> clique nos ícones do dock pra navegar
+  </div>
+</div>
+
+<!-- ============ APP CONTENT TEMPLATES (moved into windows by JS) ============ -->
+<template id="tpl-finder">
+  <div class="finder-app">
+    <div class="finder-sidebar">
+      <div class="finder-section-label">Favoritos</div>
+      <div class="finder-sidebar-item active" data-filter="all"><i class="fa-solid fa-laptop-code"></i> Todos os Projetos</div>
+      <div class="finder-sidebar-item" data-filter="devops"><i class="fa-solid fa-gears"></i> DevOps</div>
+      <div class="finder-sidebar-item" data-filter="cloud"><i class="fa-solid fa-cloud"></i> Cloud</div>
+      <div class="finder-sidebar-item" data-filter="backend"><i class="fa-solid fa-cubes"></i> Backend</div>
+      <div class="finder-section-label">Tags</div>
+      <div class="finder-sidebar-item"><span class="tag-dot" style="background:var(--petrol)"></span> Repositórios reais do GitHub</div>
+    </div>
+    <div class="finder-main">
+      <div class="finder-toolbar">
+        <span id="finder-path">Projetos</span>
+        <span class="finder-count" id="finder-count"></span>
+      </div>
+      <div class="finder-grid" id="finder-grid">
+        <div class="finder-loading"><i class="fa-solid fa-circle-notch fa-spin"></i> Carregando repositórios reais do GitHub…</div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<template id="tpl-project-detail">
+  <div class="project-detail">
+    <button class="back-btn" id="project-back"><i class="fa-solid fa-arrow-left"></i> Voltar</button>
+    <div class="project-detail-icon"><i class="fa-solid fa-cube"></i></div>
+    <h2 id="pd-name">—</h2>
+    <p id="pd-desc">—</p>
+    <div class="pd-tags" id="pd-tags"></div>
+    <div class="pd-stats" id="pd-stats"></div>
+    <a href="#" target="_blank" class="btn-open-github" id="pd-link">Abrir no GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+  </div>
+</template>
+
+<template id="tpl-terminal">
+  <div class="terminal-app">
+    <div class="terminal-output" id="term-output"></div>
+    <div class="terminal-input-line">
+      <span class="term-prompt">heloisa@portfolio:~$</span>
+      <input type="text" id="term-input" class="term-input" autocomplete="off" spellcheck="false" autocapitalize="off">
+    </div>
+  </div>
+</template>
+
+<template id="tpl-notes">
+  <div class="notes-app">
+    <div class="notes-sidebar">
+      <div class="note-item active" data-note="sobre">
+        <strong>Sobre Mim</strong>
+        <span>Quem eu sou, resumidamente</span>
+      </div>
+      <div class="note-item" data-note="disponibilidade">
+        <strong>Disponibilidade</strong>
+        <span>Remoto / híbrido</span>
+      </div>
+      <div class="note-item" data-note="stack">
+        <strong>Stack Atual</strong>
+        <span>O que uso no dia a dia</span>
+      </div>
+    </div>
+    <div class="notes-paper" id="notes-paper"></div>
+  </div>
+</template>
+
+<template id="tpl-mail">
+  <div class="mail-app">
+    <div class="mail-header-fields">
+      <div class="mail-field"><label>Para:</label><span>heloisa.design.99freelas@gmail.com</span></div>
+      <div class="mail-field"><label>Assunto:</label><input type="text" id="mail-subject" value="Oportunidade via Portfolio"></div>
+    </div>
+    <form id="mail-form">
+      <div class="mail-field-stack">
+        <input type="text" id="mail-name" placeholder="Seu nome" required>
+        <input type="email" id="mail-email" placeholder="Seu e-mail" required>
+      </div>
+      <textarea id="mail-body" placeholder="Olá Heloisa, gostaria de conversar sobre uma oportunidade..." required></textarea>
+      <button type="submit" class="mail-send-btn"><i class="fa-solid fa-paper-plane"></i> Enviar</button>
+      <div class="mail-status" id="mail-status"></div>
+    </form>
+  </div>
+</template>
+
+<template id="tpl-safari">
+  <div class="safari-app">
+    <div class="safari-toolbar">
+      <div class="safari-tabs">
+        <div class="safari-tab active" data-site="linkedin"><i class="fa-brands fa-linkedin"></i> LinkedIn</div>
+        <div class="safari-tab" data-site="github"><i class="fa-brands fa-github"></i> GitHub</div>
+      </div>
+      <div class="safari-address-bar"><i class="fa-solid fa-lock"></i> <span id="safari-url">linkedin.com/in/heloisa-pgarcia</span></div>
+    </div>
+    <div class="safari-content" id="safari-content"></div>
+  </div>
+</template>
+
+<template id="tpl-about-mac">
+  <div class="about-mac-app">
+    <div class="am-icon">
+      <svg viewBox="0 0 64 64" width="56" height="56">
+        <rect x="16" y="14" width="7" height="36" rx="3.5" fill="#7fb8c9"/>
+        <rect x="41" y="14" width="7" height="36" rx="3.5" fill="#7fb8c9"/>
+        <polygon points="23,28 41,22 41,36 23,42" fill="#ff7a59"/>
+      </svg>
+    </div>
+    <h2>heloisaOS</h2>
+    <div class="am-version">Versão Portfolio 2.0 — build <span id="am-date"></span></div>
+    <table class="am-table">
+      <tr><td>Desenvolvedora</td><td>Heloisa Garcia</td></tr>
+      <tr><td>Chip</td><td>Café Ultra™ (8 xícaras/dia)</td></tr>
+      <tr><td>Memória</td><td>Conhecimento ilimitado (em expansão)</td></tr>
+      <tr><td>Armazenamento</td><td>heloisapegarcia.github.io</td></tr>
+      <tr><td>Status</td><td><span class="am-status-dot"></span> Disponível para oportunidades</td></tr>
+    </table>
+  </div>
+</template>
+
+<template id="tpl-trash">
+  <div class="trash-app">
+    <i class="fa-regular fa-trash-can"></i>
+    <p>A lixeira está vazia.</p>
+    <span>Nenhum bug foi encontrado aqui. Ainda.</span>
+  </div>
+</template>
+
+<!-- ============ MOBILE FALLBACK ============ -->
+<div class="mobile-fallback" id="mobile-fallback">
+  <header class="mf-header">
+    <div class="mf-logo">Heloisa<span>.Garcia</span></div>
+    <a href="classic/index.html" class="mf-link-full">Ver versão clássica</a>
   </header>
 
-  <!-- HERO SECTION -->
-  <section id="hero" class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="hero-subtitle">Boas-vindas ao meu espaço</div>
-        <h1>Olá, eu sou<br><span class="gradient-text">Heloisa Garcia</span></h1>
-        <div class="hero-typing">
-          <span id="typed-text"></span><span class="cursor">|</span>
-        </div>
-        <p class="hero-desc">
-          Desenvolvedora de Software graduada em Análise e Desenvolvimento de Sistemas. Apaixonada por integrar engenharia de software, automação de infraestrutura e arquitetura em nuvem para construir sistemas altamente disponíveis e escaláveis.
-        </p>
-        <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary">
-            Ver Projetos <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <a href="Profile.pdf" download="Curriculo-Heloisa-Garcia.pdf" id="download-cv" class="btn btn-secondary">
-            <i class="fa-solid fa-file-arrow-down"></i> Baixar CV (PDF)
-          </a>
-        </div>
-      </div>
-      
-      <!-- Premium DevOps Interactive Terminal Mockup -->
-      <div class="hero-visual">
-        <div class="terminal-mockup glass">
-          <div class="terminal-header">
-            <div class="terminal-dots">
-              <span class="terminal-dot red"></span>
-              <span class="terminal-dot yellow"></span>
-              <span class="terminal-dot green"></span>
-            </div>
-            <div class="terminal-tabs">
-              <button class="terminal-tab active" data-tab="cicd" aria-label="Ver código CI/CD"><i class="fa-brands fa-github"></i> pipeline.yaml</button>
-              <button class="terminal-tab" data-tab="terraform" aria-label="Ver código Terraform"><i class="fa-solid fa-cloud"></i> main.tf</button>
-              <button class="terminal-tab" data-tab="docker" aria-label="Ver código Docker Compose"><i class="fa-brands fa-docker"></i> compose.yml</button>
-            </div>
-          </div>
-          <div class="terminal-body" id="terminal-body">
-            <!-- Code content loaded dynamically via JavaScript -->
-          </div>
-        </div>
-      </div>
+  <section class="mf-hero">
+    <div class="mf-badge">💻 Experiência desktop interativa disponível no computador</div>
+    <h1>Heloisa Garcia</h1>
+    <p>Software Developer · DevOps & Cloud Architect</p>
+    <p class="mf-hint">Acesse pelo computador para explorar o desktop simulado (Finder, Terminal, Mail e mais).</p>
+  </section>
+
+  <section class="mf-section">
+    <h2>Sobre</h2>
+    <p>Graduada em Análise e Desenvolvimento de Sistemas, hoje aprofundando em DevOps e Arquitetura Cloud na FIAP. Foco em automatizar ciclos de entrega, otimizar pipelines de CI/CD e gerenciar ambientes resilientes na nuvem.</p>
+  </section>
+
+  <section class="mf-section">
+    <h2>Competências</h2>
+    <div class="mf-chips" id="mf-chips"></div>
+  </section>
+
+  <section class="mf-section">
+    <h2>Projetos</h2>
+    <div class="mf-projects" id="mf-projects">
+      <div class="mf-loading"><i class="fa-solid fa-circle-notch fa-spin"></i> Carregando…</div>
     </div>
   </section>
 
-  <!-- DEVOPS LIVE STATUS MONITOR WIDGET -->
-  <div class="status-widget-container container">
-    <div class="status-widget glass">
-      <div class="status-header">
-        <span class="pulse-dot"></span>
-        <span class="status-title">DevOps Infrastructure Monitor <small style="opacity:.6; font-weight:500;">(demo)</small></span>
-      </div>
-      <div class="status-items">
-        <div class="status-item">
-          <i class="fa-brands fa-aws" style="color: #ff9900;"></i>
-          <span>AWS Cloud: <strong class="status-ok">Operational</strong></span>
-        </div>
-        <div class="status-item">
-          <i class="fa-brands fa-github"></i>
-          <span>GitHub Actions: <strong class="status-ok">Passing</strong></span>
-        </div>
-        <div class="status-item">
-          <i class="fa-brands fa-docker" style="color: #0db7ed;"></i>
-          <span>Docker Registry: <strong class="status-ok">Healthy</strong></span>
-        </div>
-        <div class="status-item">
-          <i class="fa-solid fa-bolt" style="color: #27c93f;"></i>
-          <span>Monitoring: <strong class="status-ok">24/7</strong></span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- STATS COUNTER BAR -->
-  <div class="stats-bar-container container">
-    <div class="stats-grid">
-      <div class="stat-card glass">
-        <div class="stat-number" data-target="2">0</div>
-        <div class="stat-label">Anos de Foco em TI</div>
-      </div>
-      <div class="stat-card glass">
-        <div class="stat-number" data-target="2">0</div>
-        <div class="stat-label">Certificações & Extensões</div>
-      </div>
-      <div class="stat-card glass">
-        <div class="stat-number" data-target="2">0</div>
-        <div class="stat-label">Instituições de Ensino</div>
-      </div>
-      <div class="stat-card glass">
-        <div class="stat-number" data-target="10">0</div>
-        <div class="stat-label">Projetos & Versões</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ABOUT / RESUMO SECTION -->
-  <section id="about" class="reveal">
-    <div class="container">
-      <h2 class="section-title">Sobre Mim</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            Sou graduada em Análise e Desenvolvimento de Sistemas com foco em alinhar o desenvolvimento de software a práticas de infraestrutura modernas. Minha jornada profissional me direcionou à especialização em DevOps e Arquitetura Cloud, na qual busco automatizar ciclos de entrega, otimizar fluxos de CI/CD e gerenciar ambientes resilientes na nuvem.
-          </p>
-          <p>
-            Atualmente, estou me aprofundando em arquitetura em nuvem na FIAP, aplicando conceitos teóricos a desafios práticos de automação e infraestrutura como código (IaC). Tenho experiência hands-on em controle de versionamento, modelagem de banco de dados relacionais e desenvolvimento backend.
-          </p>
-          
-          <!-- Identity Badge 3D Card -->
-          <div class="identity-card-wrapper">
-            <div class="identity-card glass tilt-card">
-              <div class="badge-chip"></div>
-              <div class="badge-header">
-                <i class="fa-solid fa-id-badge badge-icon"></i>
-                <span class="badge-system">SYS.ID // HELOISA GARCIA</span>
-              </div>
-              <div class="badge-info">
-                <h3>Heloisa Garcia</h3>
-                <p class="badge-role">DevOps & Cloud Developer</p>
-                <div class="badge-status">
-                  <span class="pulse-dot"></span> Active Credentials
-                </div>
-              </div>
-              <div class="badge-footer">
-                <span>FIAP Cloud Architecture</span>
-                <span class="badge-code">ACCESS: GRANTED</span>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="about-highlights">
-          <div class="highlight-card glass accent-petrol">
-            <div class="highlight-icon"><i class="fa-solid fa-code"></i></div>
-            <h3>Dev Backend</h3>
-            <p>Desenvolvimento focado em Java, lógica de programação e APIs REST robustas.</p>
-          </div>
-
-          <div class="highlight-card glass accent-coral">
-            <div class="highlight-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
-            <h3>DevOps & Cloud</h3>
-            <p>Especialização em andamento na FIAP com foco em AWS, CI/CD e infraestrutura de alta performance.</p>
-          </div>
-
-          <div class="highlight-card glass accent-amber">
-            <div class="highlight-icon"><i class="fa-solid fa-database"></i></div>
-            <h3>Banco de Dados</h3>
-            <p>Modelagem de dados sólida e otimização utilizando Oracle SQL e bancos relacionais.</p>
-          </div>
-
-          <div class="highlight-card glass accent-cyan">
-            <div class="highlight-icon"><i class="fa-solid fa-rocket"></i></div>
-            <h3>Automação</h3>
-            <p>Processos eficientes de versionamento de código e fluxos ágeis com Git e GitHub.</p>
-          </div>
-        </div>
-      </div>
+  <section class="mf-section">
+    <h2>Contato</h2>
+    <form id="mf-form" class="mf-form">
+      <input type="text" id="mf-name" placeholder="Seu nome" required>
+      <input type="email" id="mf-email" placeholder="Seu e-mail" required>
+      <textarea id="mf-msg" placeholder="Mensagem" required></textarea>
+      <button type="submit">Enviar mensagem</button>
+      <div class="mf-status" id="mf-status"></div>
+    </form>
+    <div class="mf-socials">
+      <a href="https://www.linkedin.com/in/heloisa-pgarcia" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://github.com/HeloisaPeGarcia" target="_blank"><i class="fa-brands fa-github"></i></a>
+      <a href="mailto:heloisa.design.99freelas@gmail.com"><i class="fa-solid fa-envelope"></i></a>
     </div>
   </section>
+</div>
 
-  <!-- SKILLS SECTION -->
-  <section id="skills" class="reveal">
-    <div class="container">
-      <h2 class="section-title">Competências</h2>
-      <div class="skills-container">
-        
-        <!-- Category: Programação -->
-        <div class="skills-category glass accent-top-petrol">
-          <h3><i class="fa-solid fa-code"></i> Programação</h3>
-          <div class="skill-list">
-            <div class="skill-chip" data-level="avancado"><span class="skill-chip-name">Java</span><span class="skill-chip-level">Avançado</span></div>
-            <div class="skill-chip" data-level="avancado"><span class="skill-chip-name">JavaScript</span><span class="skill-chip-level">Avançado</span></div>
-            <div class="skill-chip" data-level="intermediario"><span class="skill-chip-name">Python</span><span class="skill-chip-level">Intermediário</span></div>
-            <div class="skill-chip" data-level="intermediario"><span class="skill-chip-name">C#</span><span class="skill-chip-level">Intermediário</span></div>
-          </div>
-        </div>
-
-        <!-- Category: DevOps & Infra -->
-        <div class="skills-category glass accent-top-coral">
-          <h3><i class="fa-solid fa-gears"></i> DevOps & Infraestrutura</h3>
-          <div class="skill-list">
-            <div class="skill-chip" data-level="avancado"><span class="skill-chip-name">Git &amp; GitHub</span><span class="skill-chip-level">Avançado</span></div>
-            <div class="skill-chip" data-level="avancado"><span class="skill-chip-name">Linux</span><span class="skill-chip-level">Avançado</span></div>
-            <div class="skill-chip" data-level="intermediario"><span class="skill-chip-name">Docker</span><span class="skill-chip-level">Intermediário</span></div>
-            <div class="skill-chip" data-level="intermediario"><span class="skill-chip-name">CI/CD Pipelines</span><span class="skill-chip-level">Intermediário</span></div>
-          </div>
-        </div>
-
-        <!-- Category: Cloud & DB -->
-        <div class="skills-category glass accent-top-amber">
-          <h3><i class="fa-solid fa-server"></i> Cloud & Bancos de Dados</h3>
-          <div class="skill-list">
-            <div class="skill-chip" data-level="intermediario"><span class="skill-chip-name">AWS / Azure</span><span class="skill-chip-level">Intermediário</span></div>
-            <div class="skill-chip" data-level="avancado"><span class="skill-chip-name">Oracle Database</span><span class="skill-chip-level">Avançado</span></div>
-            <div class="skill-chip" data-level="avancado"><span class="skill-chip-name">SQL Server / MySQL</span><span class="skill-chip-level">Avançado</span></div>
-            <div class="skill-chip" data-level="avancado"><span class="skill-chip-name">Inglês Técnico</span><span class="skill-chip-level">Avançado</span></div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE & EDUCATION SECTION -->
-  <section id="experience" class="reveal">
-    <div class="container">
-      <h2 class="section-title">Experiência & Formação</h2>
-      <div class="experience-layout">
-        
-        <!-- Professional Timeline -->
-        <div>
-          <h3 style="font-size: 1.8rem; margin-bottom: 2rem; display: flex; align-items: center; gap: 0.75rem;">
-            <i class="fa-solid fa-briefcase" style="color: var(--accent-cyan);"></i> Histórico Profissional
-          </h3>
-          <div class="timeline">
-            
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <div class="timeline-meta">
-                <span class="timeline-date">Julho 2025 – Presente</span>
-                <span class="timeline-badge">TI</span>
-              </div>
-              <h3>Estagiária de TI</h3>
-              <div class="timeline-company">Chris Cintos de Segurança</div>
-              <ul class="timeline-desc">
-                <li>Atuação ativa no desenvolvimento e manutenção de sistemas web internos, utilizando ecossistemas modernos (Java, JavaScript, HTML/CSS).</li>
-                <li>Colaboração direta na resolução de problemas sistêmicos e no levantamento técnico de requisitos para novas funcionalidades web.</li>
-                <li>Versionamento de código estruturado e gestão de branchs/repositórios através do GitHub.</li>
-              </ul>
-            </div>
-            
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <div class="timeline-meta">
-                <span class="timeline-date">Julho 2024 – Setembro 2024</span>
-                <span class="timeline-badge">Customer Success</span>
-              </div>
-              <h3>Assistente de Atendimento ao Cliente</h3>
-              <div class="timeline-company">B2X Care Solutions</div>
-              <ul class="timeline-desc">
-                <li>Suporte técnico remoto avançado e esclarecimento de dúvidas operacionais referentes a dispositivos móveis.</li>
-                <li>Desenvolvimento acelerado de soft skills chaves: comunicação assertiva, escuta ativa e resolução ágil de conflitos sob pressão.</li>
-              </ul>
-            </div>
-            
-          </div>
-        </div>
-
-        <!-- Academic & Certifications -->
-        <div>
-          <h3 style="font-size: 1.8rem; margin-bottom: 2rem; display: flex; align-items: center; gap: 0.75rem;">
-            <i class="fa-solid fa-graduation-cap" style="color: var(--accent-cyan);"></i> Educação & Cursos
-          </h3>
-          
-          <div class="education-cards">
-            
-            <div class="edu-card glass">
-              <div class="edu-icon"><i class="fa-solid fa-award"></i></div>
-              <span class="edu-period">Março 2026 – Junho 2027</span>
-              <h4>Pós-graduação em DevOps & Cloud Architecture</h4>
-              <div class="edu-inst">FIAP</div>
-            </div>
-            
-            <div class="edu-card glass">
-              <div class="edu-icon"><i class="fa-solid fa-university"></i></div>
-              <span class="edu-period">Janeiro 2023 – Agosto 2025</span>
-              <h4>Tecnólogo em Análise e Desenvolvimento de Sistemas</h4>
-              <div class="edu-inst">Centro Universitário Senac</div>
-            </div>
-            
-            <div class="edu-card glass cert-card-badge">
-              <div class="edu-icon"><i class="fa-solid fa-certificate"></i></div>
-              <span class="edu-period">Concluído & Verificado</span>
-              <h4>Certificações & Extensões</h4>
-              <div class="cert-badges-grid">
-                <div class="cert-badge-item" onclick="openCertModal('DevOps: Repositórios no GitHub', 'Treinamento prático Alura cobrindo estratégias de Branching (GitFlow), versionamento de código, tags de release e integração com GitHub.')">
-                  <i class="fa-brands fa-github cert-icon"></i>
-                  <div class="cert-info">
-                    <strong>DevOps & GitHub</strong>
-                    <span>Alura • Ver Credencial</span>
-                  </div>
-                </div>
-                <div class="cert-badge-item" onclick="openCertModal('Criação de Assistentes Virtuais (IA)', 'Extensão Universitária no Senac Brasil focada em arquitetura de bots, modelos de linguagem e integração de APIs de inteligência artificial.')">
-                  <i class="fa-solid fa-robot cert-icon"></i>
-                  <div class="cert-info">
-                    <strong>IA & Assistentes Virtuais</strong>
-                    <span>Senac Brasil • Ver Credencial</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS GALLERY SECTION -->
-  <section id="projects" class="reveal projects">
-    <div class="container">
-      <h2 class="section-title">Meus Projetos</h2>
-      
-      <!-- Project Category Filters -->
-      <div class="projects-filter">
-        <button class="filter-btn active" data-filter="all">Todos</button>
-        <button class="filter-btn" data-filter="devops">DevOps</button>
-        <button class="filter-btn" data-filter="cloud">Nuvem / Cloud</button>
-        <button class="filter-btn" data-filter="backend">Backend / Java</button>
-      </div>
-      
-      <div class="projects-grid">
-        
-        <!-- Project 1 -->
-        <div class="project-card glass" data-category="devops">
-          <div class="project-icon"><i class="fa-brands fa-github-actions"></i></div>
-          <h3>CI/CD Pipeline Automation</h3>
-          <p>Automação completa de build, teste e entrega contínua usando GitHub Actions. Integração com SonarQube para análise de qualidade e Docker Hub para publicação de imagens.</p>
-          <div class="project-tags">
-            <span class="project-tag">GitHub Actions</span>
-            <span class="project-tag">Docker</span>
-            <span class="project-tag">CI/CD</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/HeloisaPeGarcia" target="_blank" class="project-link">
-              GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </div>
-        
-        <!-- Project 2 -->
-        <div class="project-card glass" data-category="cloud">
-          <div class="project-icon"><i class="fa-brands fa-aws"></i></div>
-          <h3>AWS IaC Infrastructure</h3>
-          <p>Arquitetura em nuvem escalável provisionada como código (IaC). Estrutura de rede em VPC, instâncias EC2 em Auto Scaling com Load Balancer e base de dados relacional RDS.</p>
-          <div class="project-tags">
-            <span class="project-tag">AWS</span>
-            <span class="project-tag">IaC</span>
-            <span class="project-tag">Cloud Architecture</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/HeloisaPeGarcia" target="_blank" class="project-link">
-              GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </div>
-        
-        <!-- Project 3 -->
-        <div class="project-card glass" data-category="backend">
-          <div class="project-icon"><i class="fa-solid fa-cubes"></i></div>
-          <h3>Spring Boot REST API</h3>
-          <p>API robusta de controle e gerenciamento corporativo construída em Java com ecossistema Spring. Autenticação JWT, ORM Hibernate e persistência em banco de dados Oracle SQL.</p>
-          <div class="project-tags">
-            <span class="project-tag">Java</span>
-            <span class="project-tag">Spring Boot</span>
-            <span class="project-tag">Oracle SQL</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/HeloisaPeGarcia" target="_blank" class="project-link">
-              GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT SECTION -->
-  <section id="contact" class="reveal">
-    <div class="container">
-      <h2 class="section-title">Contato</h2>
-      <div class="contact-grid">
-        
-        <!-- Left details panel -->
-        <div class="contact-info">
-          
-          <div class="contact-method-card glass" id="copy-email">
-            <div class="contact-icon-box"><i class="fa-solid fa-envelope"></i></div>
-            <div class="contact-details">
-              <h4>E-mail</h4>
-              <p id="email-text">heloisa.design.99freelas@gmail.com</p>
-              <span style="font-size: 0.75rem; color: var(--accent-cyan); display: block; margin-top: 4px;">Clique para copiar</span>
-            </div>
-          </div>
-          
-          <div class="contact-method-card glass" style="cursor: default;">
-            <div class="contact-icon-box"><i class="fa-solid fa-location-dot"></i></div>
-            <div class="contact-details">
-              <h4>Localização</h4>
-              <p>São Paulo, SP, Brasil</p>
-            </div>
-          </div>
-
-          <div class="contact-method-card glass" style="cursor: default;">
-            <div class="contact-icon-box"><i class="fa-solid fa-laptop-code"></i></div>
-            <div class="contact-details">
-              <h4>Disponibilidade</h4>
-              <p>Aberta a oportunidades remotas ou híbridas</p>
-            </div>
-          </div>
-
-        </div>
-        
-        <!-- Right interactive form -->
-        <div class="contact-form glass">
-          <form id="portfolio-form" onsubmit="handleFormSubmit(event)">
-            <div class="form-group">
-              <label for="form-name">Nome Completo</label>
-              <input type="text" id="form-name" class="form-control" placeholder="Seu nome ou empresa" required>
-            </div>
-            
-            <div class="form-group">
-              <label for="form-email">E-mail para Contato</label>
-              <input type="email" id="form-email" class="form-control" placeholder="seu-email@dominio.com" required>
-            </div>
-            
-            <div class="form-group">
-              <label for="form-msg">Mensagem</label>
-              <textarea id="form-msg" class="form-control" placeholder="Olá Heloisa, gostaria de conversar sobre uma oportunidade..." required></textarea>
-            </div>
-            
-            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; gap: 0.8rem; border: none;">
-              Enviar Mensagem <i class="fa-solid fa-paper-plane"></i>
-            </button>
-          </form>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CLIPBOARD FEEDBACK TOAST -->
-  <div class="clipboard-toast" id="toast">Copiado com sucesso!</div>
-
-  <!-- SUCCESS DIALOG MODAL -->
-  <div class="modal-overlay" id="success-modal">
-    <div class="modal-card glass">
-      <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
-      <h3 style="font-size: 1.5rem; margin-bottom: 0.8rem;">Mensagem Enviada!</h3>
-      <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.8rem;">
-        Obrigado pelo seu contato. Responderei no e-mail informado o mais breve possível!
-      </p>
-      <button onclick="closeModal()" class="btn btn-primary" style="display: block; margin: 0 auto; padding: 0.6rem 2rem;">
-        Fechar
-      </button>
-    </div>
-  </div>
-
-  <!-- CERTIFICATE LIGHTBOX MODAL -->
-  <div class="modal-overlay" id="cert-modal">
-    <div class="modal-card glass">
-      <div class="modal-icon"><i class="fa-solid fa-award"></i></div>
-      <h3 id="cert-title" style="font-size: 1.4rem; margin-bottom: 0.5rem; color: var(--text-main);">Certificado</h3>
-      <p id="cert-desc" style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.8rem; line-height: 1.6;"></p>
-      <button onclick="closeCertModal()" class="btn btn-primary" style="display: block; margin: 0 auto; padding: 0.6rem 2rem;">
-        Fechar
-      </button>
-    </div>
-  </div>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="container footer-content">
-      <div class="footer-socials">
-        <a href="https://www.linkedin.com/in/heloisa-pgarcia" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="https://github.com/HeloisaPeGarcia" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="mailto:heloisa.design.99freelas@gmail.com" class="social-icon" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
-      </div>
-      <div class="footer-copy">
-        &copy; <span id="footer-year">2026</span> Heloisa Garcia. Desenvolvido com <i class="fa-solid fa-heart" style="color: #ff4a5a; font-size: 0.8rem;"></i> e Vanilla CSS.
-        &middot;
-        <a href="https://github.com/HeloisaPeGarcia/heloisapegarcia.github.io" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">Ver código-fonte</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Link custom script.js -->
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
